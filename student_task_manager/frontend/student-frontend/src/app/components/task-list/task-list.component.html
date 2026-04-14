@@ -1,0 +1,14 @@
+<div class="container mt-4">
+  <h2>Student Task Manager</h2>
+
+  <input [(ngModel)]="newTask.title" placeholder="Task title" class="form-control mb-2">
+  <textarea [(ngModel)]="newTask.description" placeholder="Description" class="form-control mb-2"></textarea>
+  <button (click)="addTask()" class="btn btn-primary">Add Task</button>
+
+  <div class="card mt-3" *ngFor="let task of tasks">
+    <div class="card-body">
+      <h5>{{ task.title }}</h5>
+      <p>{{ task.description }}</p>
+    </div>
+  </div>
+</div>

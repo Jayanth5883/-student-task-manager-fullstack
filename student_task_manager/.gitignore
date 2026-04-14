@@ -1,0 +1,17 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/db.sqlite3
+*.pyc
+
+# React
+react-frontend/node_modules/
+
+# Angular
+angular-frontend/node_modules/
+angular-frontend/.angular/
+
+# Common
+.env
+dist/
+build/
